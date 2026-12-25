@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found</title>
+<script>
+  // GitHub Pages addresses are case-sensitive. Send any spelling of a known site name to the real one.
+  (function () {
+    var sites = ["CalicoyoteDesign"], first = location.pathname.split("/")[1].toLowerCase();
+    for (var i = 0; i < sites.length; i++) {
+      var home = "/" + sites[i] + "/";
+      if (first === sites[i].toLowerCase() && location.pathname !== home) location.replace(home + location.search + location.hash);
+    }
+  })();
+</script>
+<style>body{margin:0;min-height:100vh;display:grid;place-content:center;text-align:center;font:18px/1.5 system-ui,sans-serif;background:#f3dcc4;color:#2b1d14}a{color:inherit}</style>
+</head>
+<body><p>This page doesn't exist.<br><a href="/CalicoyoteDesign/">Go to Calicoyote Design</a></p></body>
+</html>
